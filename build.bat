@@ -1,0 +1,1 @@
+g++ xxtea.cpp -g -o xxtea.exe

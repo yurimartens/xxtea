@@ -1,0 +1,1 @@
+xxtea.exe 0 12 34 56 78 source.bin encrypted.bin
